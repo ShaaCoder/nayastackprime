@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrimeLiving | Presented by Nayastack</title>
+  <meta name="description" content="PrimeLiving is a modern real estate platform to showcase properties, capture leads, and manage agents — presented by Nayastack." />
+  <meta property="og:title" content="PrimeLiving — Real Estate Platform by Nayastack" />
+  <meta property="og:description" content="Showcase properties, capture leads, and manage your real estate business with a modern, responsive platform." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-primeliving.jpg" />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#0ea5e9', // sky-500
+              dark: '#0284c7',
+            },
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .glass { backdrop-filter: saturate(180%) blur(12px); background: rgba(255,255,255,0.6);} 
+    .radial { background: radial-gradient(1200px 600px at 10% 10%, rgba(14,165,233,.12), transparent),
+                          radial-gradient(800px 400px at 90% 20%, rgba(99,102,241,.10), transparent); }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(2,132,199,.12), 0 2px 6px rgba(2,132,199,.08);}
+  </style>
+  
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "PrimeLiving Real Estate Platform",
+    "brand": {"@type": "Organization", "name": "Nayastack", "url": "https://www.nayastack.com/"},
+    "description": "Modern real estate platform with listings, agent profiles, lead capture, and admin dashboard.",
+    "url": "",
+    "image": "/og-primeliving.jpg",
+    "offers": {"@type": "Offer", "priceCurrency": "INR", "price": "Custom"}
+  }
+  </script>
+</head>
+<body class="antialiased text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 glass border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+      <a href="https://www.nayastack.com/" class="flex items-center gap-2 group" target="_blank" rel="noopener">
+        <div class="h-9 w-9 rounded-2xl bg-brand text-white grid place-items-center shadow-soft">NS</div>
+        <div class="leading-tight">
+          <div class="font-semibold">Nayastack</div>
+          <div class="text-xs text-slate-500 -mt-0.5">presents PrimeLiving</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="hover:text-brand">Features</a>
+        <a href="#tour" class="hover:text-brand">Product Tour</a>
+        <a href="#pricing" class="hover:text-brand">Pricing</a>
+        <a href="#contact" class="hover:text-brand">Contact</a>
+        <a href="#demo" class="px-4 py-2 rounded-xl bg-brand text-white hover:bg-brand-dark shadow-soft">Book a Demo</a>
+      </nav>
+      <button class="md:hidden inline-flex items-center p-2 rounded-lg border border-slate-200" onclick="document.getElementById('mobile').classList.toggle('hidden')" aria-label="Toggle menu">☰</button>
+    </div>
+    <div id="mobile" class="md:hidden hidden border-t border-slate-200">
+      <div class="px-4 py-3 flex flex-col gap-3 text-sm">
+        <a href="#features" class="hover:text-brand">Features</a>
+        <a href="#tour" class="hover:text-brand">Product Tour</a>
+        <a href="#pricing" class="hover:text-brand">Pricing</a>
+        <a href="#contact" class="hover:text-brand">Contact</a>
+        <a href="#demo" class="px-4 py-2 rounded-xl bg-brand text-white text-center">Book a Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="radial relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6">
+          <h1 class="text-4xl md:text-5xl font-bold tracking-tight">PrimeLiving — Your All‑in‑One <span class="text-brand">Real Estate</span> Platform</h1>
+          <p class="mt-4 text-lg text-slate-600">Showcase properties, build agent credibility, and convert visitors into qualified leads with a fast, modern, mobile‑first experience.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#demo" class="px-5 py-3 rounded-xl bg-brand text-white hover:bg-brand-dark shadow-soft">Book a Live Demo</a>
+            <a href="#features" class="px-5 py-3 rounded-xl border border-slate-300 hover:border-brand">Explore Features</a>
+          </div>
+          <div class="mt-6 text-sm text-slate-500">Trusted implementation by <a class="underline hover:text-brand" href="https://www.nayastack.com/" target="_blank" rel="noopener">Nayastack</a></div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl border border-slate-200 shadow-soft overflow-hidden bg-white">
+            <!-- Replace the img src with your real screenshot -->
+            <img src="/screens/primeliving-dashboard.png" alt="PrimeLiving Admin Dashboard" class="w-full object-cover" onerror="this.src='https://placehold.co/1200x720?text=PrimeLiving+Dashboard+Preview'"/>
+            <div class="absolute top-3 left-3 text-xs bg-white/80 px-2 py-1 rounded-full border border-slate-200">Admin Dashboard</div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="p-4 rounded-2xl border bg-white">
+          <div class="text-2xl font-semibold">2x</div>
+          <div class="text-sm text-slate-500">Faster Page Loads*</div>
+        </div>
+        <div class="p-4 rounded-2xl border bg-white">
+          <div class="text-2xl font-semibold">+40%</div>
+          <div class="text-sm text-slate-500">More Leads Captured*</div>
+        </div>
+        <div class="p-4 rounded-2xl border bg-white">
+          <div class="text-2xl font-semibold">100%</div>
+          <div class="text-sm text-slate-500">Mobile Responsive</div>
+        </div>
+        <div class="p-4 rounded-2xl border bg-white">
+          <div class="text-2xl font-semibold">5‑min</div>
+          <div class="text-sm text-slate-500">Easy Listing Updates</div>
+        </div>
+      </div>
+      <p class="mt-3 text-xs text-slate-400">*Illustrative metrics based on typical migrations to modern stacks.</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-16 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-bold">Features that Convert</h2>
+        <p class="mt-2 text-slate-600">Everything your real estate business needs, in one place.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white border">
+          <h3 class="font-semibold">Advanced Property Search</h3>
+          <p class="mt-2 text-slate-600">Filter by price, location, type, bedrooms, status, and more.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border">
+          <h3 class="font-semibold">Beautiful Property Pages</h3>
+          <p class="mt-2 text-slate-600">High‑resolution galleries, features, maps, and agent info.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border">
+          <h3 class="font-semibold">Lead Capture & Routing</h3>
+          <p class="mt-2 text-slate-600">Inquiry forms that route to the right agent instantly.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border">
+          <h3 class="font-semibold">Agent Profiles</h3>
+          <p class="mt-2 text-slate-600">Build trust with bios, specialties, ratings, and reviews.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border">
+          <h3 class="font-semibold">Admin Dashboard</h3>
+          <p class="mt-2 text-slate-600">Manage listings, leads, agents, and view platform stats.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border">
+          <h3 class="font-semibold">Fast & Secure</h3>
+          <p class="mt-2 text-slate-600">Built on React + TypeScript + Vite with Tailwind CSS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Tour -->
+  <section id="tour" class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-bold">Take a Quick Tour</h2>
+        <p class="mt-2 text-slate-600">A snapshot of the most important pages your customers will love.</p>
+      </div>
+      <div class="mt-10 grid lg:grid-cols-3 gap-6">
+        <figure class="rounded-2xl border overflow-hidden bg-white">
+          <img src="/screens/primeliving-home.png" alt="Homepage" class="w-full" onerror="this.src='https://placehold.co/800x520?text=Homepage+Preview'"/>
+          <figcaption class="px-4 py-3 text-sm text-slate-600">Homepage with featured listings & agents</figcaption>
+        </figure>
+        <figure class="rounded-2xl border overflow-hidden bg-white">
+          <img src="/screens/primeliving-property.png" alt="Property Detail" class="w-full" onerror="this.src='https://placehold.co/800x520?text=Property+Detail+Preview'"/>
+          <figcaption class="px-4 py-3 text-sm text-slate-600">Detailed property page with gallery & specs</figcaption>
+        </figure>
+        <figure class="rounded-2xl border overflow-hidden bg-white">
+          <img src="/screens/primeliving-agents.png" alt="Agents" class="w-full" onerror="this.src='https://placehold.co/800x520?text=Agents+Preview'"/>
+          <figcaption class="px-4 py-3 text-sm text-slate-600">Agent profiles showcasing your team</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing / Packages -->
+  <section id="pricing" class="py-16 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-bold">Simple Packages</h2>
+        <p class="mt-2 text-slate-600">We tailor implementations for agencies, builders, and independent brokers.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white border flex flex-col">
+          <h3 class="text-xl font-semibold">Starter</h3>
+          <p class="mt-1 text-sm text-slate-600">For single‑office teams getting online fast.</p>
+          <div class="mt-4 text-3xl font-bold">Custom</div>
+          <ul class="mt-4 space-y-2 text-slate-600 text-sm">
+            <li>Branded theme & pages</li>
+            <li>10 property listings</li>
+            <li>Lead capture forms</li>
+            <li>Basic analytics</li>
+          </ul>
+          <a href="#contact" class="mt-6 px-4 py-2 rounded-xl bg-brand text-white text-center hover:bg-brand-dark">Get Quote</a>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border flex flex-col ring-2 ring-brand">
+          <h3 class="text-xl font-semibold">Growth</h3>
+          <p class="mt-1 text-sm text-slate-600">For agencies scaling listings & teams.</p>
+          <div class="mt-4 text-3xl font-bold">Custom</div>
+          <ul class="mt-4 space-y-2 text-slate-600 text-sm">
+            <li>Unlimited listings</li>
+            <li>Agent profiles & routing</li>
+            <li>Lead management dashboard</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#contact" class="mt-6 px-4 py-2 rounded-xl bg-brand text-white text-center hover:bg-brand-dark">Get Quote</a>
+        </div>
+        <div class="p-6 rounded-2xl bg-white border flex flex-col">
+          <h3 class="text-xl font-semibold">Enterprise</h3>
+          <p class="mt-1 text-sm text-slate-600">For builders & multi‑city brokerages.</p>
+          <div class="mt-4 text-3xl font-bold">Custom</div>
+          <ul class="mt-4 space-y-2 text-slate-600 text-sm">
+            <li>Custom modules & integrations</li>
+            <li>SLA & dedicated manager</li>
+            <li>Role‑based access</li>
+            <li>Training & onboarding</li>
+          </ul>
+          <a href="#contact" class="mt-6 px-4 py-2 rounded-xl bg-brand text-white text-center hover:bg-brand-dark">Get Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="demo" class="py-16 lg:py-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-bold">Ready to See PrimeLiving in Action?</h2>
+      <p class="mt-2 text-slate-600">Book a 20‑minute walkthrough with the Nayastack team and explore how this fits your goals.</p>
+      <a href="#contact" class="inline-block mt-6 px-6 py-3 rounded-xl bg-brand text-white hover:bg-brand-dark shadow-soft">Book a Demo</a>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-16 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-bold">What Clients Say</h2>
+        <p class="mt-2 text-slate-600">We build long‑term partnerships focused on outcomes.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <blockquote class="p-6 rounded-2xl bg-white border">
+          <p class="text-slate-700">“Nayastack transformed our real estate site with a clean design and faster lead capture.”</p>
+          <footer class="mt-3 text-sm text-slate-500">— Business Owner</footer>
+        </blockquote>
+        <blockquote class="p-6 rounded-2xl bg-white border">
+          <p class="text-slate-700">“Smooth delivery and great communication throughout the project.”</p>
+          <footer class="mt-3 text-sm text-slate-500">— Project Manager</footer>
+        </blockquote>
+        <blockquote class="p-6 rounded-2xl bg-white border">
+          <p class="text-slate-700">“The admin dashboard makes updating listings super easy.”</p>
+          <footer class="mt-3 text-sm text-slate-500">— Sales Lead</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 lg:py-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10">
+        <div>
+          <h2 class="text-3xl font-bold">Talk to Nayastack</h2>
+          <p class="mt-2 text-slate-600">Tell us about your goals and we’ll tailor PrimeLiving to your brand, content, and workflows.</p>
+          <ul class="mt-6 space-y-2 text-slate-700">
+            <li>📧 nayastack8810@gmail.com</li>
+            <li>📞 +91 78356‑49916, +91 88105‑24651</li>
+            <li>📍 H.no. 653, Gram Sabha Pooth Kalan, Rohini Sector‑23, Delhi</li>
+            <li>🌐 <a href="https://www.nayastack.com/" target="_blank" rel="noopener" class="underline">nayastack.com</a></li>
+          </ul>
+        </div>
+        <form class="p-6 rounded-2xl border bg-white" onsubmit="event.preventDefault(); window.location.href = `mailto:nayastack8810@gmail.com?subject=PrimeLiving%20Demo%20Request&body=Name:%20${encodeURIComponent(this.name.value)}%0ACompany:%20${encodeURIComponent(this.company.value)}%0APhone:%20${encodeURIComponent(this.phone.value)}%0AEmail:%20${encodeURIComponent(this.email.value)}%0AMessage:%20${encodeURIComponent(this.message.value)}`;">
+          <div class="grid gap-4">
+            <div>
+              <label class="text-sm text-slate-600">Name</label>
+              <input name="name" required class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="Your name" />
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm text-slate-600">Company</label>
+                <input name="company" class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="Company name" />
+              </div>
+              <div>
+                <label class="text-sm text-slate-600">Phone</label>
+                <input name="phone" class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="Phone number" />
+              </div>
+            </div>
+            <div>
+              <label class="text-sm text-slate-600">Email</label>
+              <input name="email" type="email" required class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="name@company.com" />
+            </div>
+            <div>
+              <label class="text-sm text-slate-600">Message</label>
+              <textarea name="message" rows="4" class="mt-1 w-full rounded-xl border px-3 py-2" placeholder="Tell us about your project"></textarea>
+            </div>
+            <button type="submit" class="mt-2 px-5 py-3 rounded-xl bg-brand text-white hover:bg-brand-dark">Send Inquiry</button>
+            <p class="text-xs text-slate-500">Submitting will open your email app with a pre‑filled message.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-slate-500">© <span id="year"></span> Nayastack. All rights reserved.</p>
+      <div class="text-sm text-slate-500">PrimeLiving — Real Estate Platform</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
